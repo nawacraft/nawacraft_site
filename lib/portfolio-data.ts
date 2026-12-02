@@ -51,12 +51,12 @@ export const TEAM_MEMBERS: {
       expertise: "Builds end-to-end features across frontend and backend with equal depth.",
       image: "/team/aashish-khanal.png",
     },
-    {
-      name: "Basanta Sunuwar",
-      role: "Project Manager",
-      expertise: "Keeps delivery on schedule and client requirements translated into execution.",
-      image: "/team/basanta-sunuwar.png",
-    },
+    // {
+    //   name: "Basanta Sunuwar",
+    //   role: "Project Manager",
+    //   expertise: "Keeps delivery on schedule and client requirements translated into execution.",
+    //   image: "/team/basanta-sunuwar.png",
+    // },
     {
       name: "Prakash Tamu",
       role: "Fullstack Engineer",
@@ -75,12 +75,12 @@ export const TEAM_MEMBERS: {
       expertise: "Designs clean design systems and effortless user journeys.",
       image: "/team/ram-katwal.png",
     },
-    {
-      name: "Anup Acharya",
-      role: "Business Development Manager",
-      expertise: "Drives sales and partnership growth across the Nepalese market.",
-      // No photo yet — TeamSection falls back to an initials avatar.
-    },
+    // {
+    //   name: "Anup Acharya",
+    //   role: "Business Development Manager",
+    //   expertise: "Drives sales and partnership growth across the Nepalese market.",
+    //   // No photo yet — TeamSection falls back to an initials avatar.
+    // },
   ];
 
 // 6 Core Services
